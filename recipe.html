@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recipe Details - Recipe Recommender Bot</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Caprasimo&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container recipe-detail-container">
+        <header>
+            <a href="index.html" class="back-link">← Back to Recipes</a>
+            <h1 id="recipe-title">Recipe Name</h1>
+            <p class="subtitle" id="recipe-description">Recipe description</p>
+        </header>
+
+        <div class="recipe-detail-card">
+            <div class="recipe-info">
+                <div class="info-item">
+                    <span class="info-label">
+                        <span class="material-icons" style="display: inline-block; vertical-align: middle; margin-right: 6px; font-size: 18px;">schedule</span>
+                        Cooking Time:
+                    </span>
+                    <span id="cooking-time">30 minutes</span>
+                </div>
+                <div class="info-item">
+                    <span class="info-label">
+                        <span class="material-icons" style="display: inline-block; vertical-align: middle; margin-right: 6px; font-size: 18px;">people</span>
+                        Servings:
+                    </span>
+                    <span id="servings">4</span>
+                </div>
+                <div class="info-item">
+                    <span class="info-label">
+                        <span class="material-icons" style="display: inline-block; vertical-align: middle; margin-right: 6px; font-size: 18px;">local_fire_department</span>
+                        Difficulty:
+                    </span>
+                    <span id="difficulty">Medium</span>
+                </div>
+            </div>
+
+            <div class="recipe-section">
+                <h2 class="section-title">Ingredients</h2>
+                <ul id="ingredients-list" class="detail-ingredients-list"></ul>
+            </div>
+
+            <div class="recipe-section">
+                <h2 class="section-title">Instructions</h2>
+                <ol id="instructions-list" class="instructions-list"></ol>
+            </div>
+
+            <div class="chef-tip-large">
+                <strong>
+                    <span class="material-icons" style="display: inline-block; vertical-align: middle; margin-right: 6px; font-size: 18px;">lightbulb</span>
+                    Chef's Tip:
+                </strong>
+                <span id="recipe-tip"></span>
+            </div>
+        </div>
+    </div>
+
+    <script src="recipe-detail.js"></script>
+</body>
+</html>
+

@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recipe Recommender Bot</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Caprasimo&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="top-controls">
+            <button id="viewFavoritesBtn" class="favorites-toggle" aria-label="View favorites">
+                <span class="favorites-icon">
+                    <span class="material-icons">favorite</span>
+                </span>
+                <span class="favorites-text">Favorites</span>
+                <span class="favorites-count" id="favoritesCount">0</span>
+            </button>
+            <button id="darkModeToggle" class="dark-mode-toggle" aria-label="Toggle dark mode">
+                <span class="dark-mode-icon">
+                    <span class="material-icons">dark_mode</span>
+                </span>
+                <span class="dark-mode-text">Dark Mode</span>
+            </button>
+        </div>
+        <header>
+            <h1>
+                <span class="material-icons" style="display: inline-block; vertical-align: middle; margin-right: 10px; font-size: 2rem;">restaurant_menu</span>
+                Recipe Recommender Bot
+            </h1>
+            <p class="subtitle">Discover delicious recipes from your ingredients</p>
+        </header>
+
+        <div class="search-section">
+            <div class="search-box">
+                <input 
+                    type="text" 
+                    id="ingredientInput" 
+                    data-placeholder="Enter ingredients (e.g., tomatoes, cheese, pasta)"
+                    placeholder="Enter ingredients (e.g., tomatoes, cheese, pasta)"
+                    class="search-input"
+                >
+                <button id="findRecipesBtn" class="find-btn">Find Recipes</button>
+            </div>
+        </div>
+
+        <div id="recommendations-section" class="recommendations-section">
+            <h2 class="recommendations-title">
+                <span class="material-icons" style="display: inline-block; vertical-align: middle; margin-right: 8px;">star</span>
+                Recipe Recommendations
+            </h2>
+            <p class="recommendations-subtitle">Explore recipes by cuisine and category</p>
+            <div class="category-tabs" id="categoryTabs"></div>
+            <div id="categoryResults" class="category-results"></div>
+        </div>
+
+        <div id="results" class="results-container"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
