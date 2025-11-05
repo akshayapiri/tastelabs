@@ -1,0 +1,18 @@
+{
+  "name": "recipe-recommender-bot",
+  "version": "1.0.0",
+  "description": "A clean and modern web application that suggests recipes based on ingredients",
+  "main": "index.html",
+  "scripts": {
+    "start": "echo 'Static site - no build needed' && exit 0"
+  },
+  "keywords": [
+    "recipes",
+    "cooking",
+    "ingredients",
+    "food"
+  ],
+  "author": "",
+  "license": "MIT"
+}
+
